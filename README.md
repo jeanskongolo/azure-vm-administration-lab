@@ -264,3 +264,61 @@ Verified that unauthorized inbound RDP traffic was blocked by the DenyAllInBound
 ### CPU Performance Monitoring Screenshot
 
 ![Azure CPU Monitoring](./azure-cpu-metrics..png)
+
+## Azure Policy and Governance - Lab 16
+
+### Project Overview
+
+Implemented Azure Policy to evaluate resource location compliance and demonstrate cloud governance within an Azure environment.
+
+### Lab Configuration
+
+| Configuration | Value |
+|---|---|
+| Resource Group | Practice-skills |
+| Policy Definition | Allowed locations |
+| Policy Assignment | AZ104-Allowed-Locations-Policy |
+| Approved Region | East US 2 |
+| Policy Effect | Audit |
+| Enforcement Mode | DoNotEnforce |
+| Virtual Machine | AZ104-WINDOWS-01 |
+
+### Hands-on Implementation
+
+- Reviewed built-in Azure Policy definitions.
+- Created a resource group-level policy assignment.
+- Configured East US 2 as the approved deployment region.
+- Configured Audit mode with non-enforcement.
+- Reviewed policy assignment parameters.
+- Evaluated resource compliance.
+- Verified individual virtual machine compliance.
+
+### Compliance Results
+
+| Metric | Result |
+|---|---|
+| Evaluated Resources | 15 |
+| Compliant Resources | 15 |
+| Non-compliant Resources | 0 |
+| Overall Policy Compliance | 100% |
+| Virtual Machine Compliance | Compliant |
+
+### Skills Demonstrated
+
+- Azure Policy Administration
+- Azure Governance
+- Resource Compliance Monitoring
+- Policy Assignment and Scope Management
+- Policy Effects and Enforcement Modes
+- Cloud Infrastructure Compliance
+
+### Virtual Machine Compliance Evidence
+
+![Azure VM Policy Compliance](AZ104-Lab16-VM-Compliance.png)
+
+### Project Outcome
+
+Successfully implemented and validated an Azure Policy assignment in a hands-on lab environment, achieving 100% compliance across 15 evaluated resources. Demonstrated practical Azure governance and compliance administration skills aligned with AZ-104.
+
+The policy was configured for compliance evaluation without blocking resource deployments.
+
