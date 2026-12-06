@@ -433,3 +433,66 @@ Successfully reviewed Azure infrastructure costs and configured budget alerts at
 Demonstrated practical cloud cost monitoring and financial governance in an Azure lab environment.
 
 Budget alerts provide spending notifications but do not automatically stop Azure resources.
+
+
+## Azure Blob Storage and Data Recovery
+
+### Project Objective
+
+Implemented and tested Azure Blob Storage data protection and recovery capabilities in a hands-on lab environment.
+
+### Lab Environment
+
+| Component | Configuration |
+|---|---|
+| Cloud Platform | Microsoft Azure |
+| Storage Account | az104restorelab01 |
+| Container | az104-lab-data |
+| Blob Type | Block Blob |
+| Access Tier | Hot |
+| Soft Delete Retention | 7 days |
+| Test File | az104-test.txt |
+| File Size | 97 bytes |
+
+### Hands-on Implementation
+
+- Created an Azure Blob Storage container.
+- Uploaded and inspected a test file.
+- Reviewed Azure Storage access tiers.
+- Verified server-side encryption.
+- Verified blob and container soft delete settings.
+- Simulated accidental file deletion.
+- Located the soft-deleted blob.
+- Successfully recovered the deleted file.
+- Verified the original file contents after recovery.
+
+### Recovery Results
+
+| Test | Result |
+|---|---|
+| Blob Upload | Successful |
+| Soft Deletion | Successful |
+| Deleted Blob Identification | Successful |
+| Blob Recovery | Successful |
+| File Content Verification | Successful |
+
+### Skills Demonstrated
+
+- Azure Storage Administration
+- Azure Blob Storage
+- Storage Containers
+- Storage Access Tiers
+- Azure Data Protection
+- Soft Delete Recovery
+- Data Integrity Verification
+- Disaster Recovery Fundamentals
+
+### Recovery Verification Screenshot
+
+The following screenshot demonstrates that the original file contents were successfully recovered after accidental deletion.
+
+![Azure Blob Recovery Verification](Azure-Blob-Recovery-Verification.png)
+
+### Project Outcome
+
+Successfully demonstrated Azure Blob Storage recovery using the Soft Delete feature, validating practical storage administration and data protection skills aligned with AZ-104.
