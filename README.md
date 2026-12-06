@@ -372,3 +372,64 @@ Implement Azure resource protection using management locks to prevent accidental
 Successfully configured and verified Azure resource locks in a hands-on lab environment. Confirmed resource group lock inheritance and validated successful lock creation through Azure Activity Log.
 
 The Delete lock protects resources against accidental management-plane deletion while allowing authorized modifications.
+
+## Azure Cost Management and Budget Alerts
+
+### Project Objective
+
+Monitor Azure infrastructure spending, analyze resource costs, and implement budget alerts to improve cloud financial governance.
+
+### Lab Configuration
+
+| Configuration | Value |
+|---|---|
+| Budget Name | MonthlyBudget |
+| Monthly Budget | $200 |
+| Evaluated Spend | $8.58 |
+| Budget Utilization | 4.29% |
+| Monthly Cost Forecast | $111.63 |
+| Budget Reset Period | Monthly |
+| Alert Type | Actual Cost |
+
+### Budget Alert Configuration
+
+| Threshold | Alert Amount |
+|---|---|
+| 50% | $100 |
+| 80% | $160 |
+| 100% | $200 |
+
+### Hands-on Implementation
+
+- Reviewed Azure Cost Management.
+- Analyzed accumulated and daily resource costs.
+- Reviewed service-level spending.
+- Identified virtual machine and storage costs.
+- Analyzed monthly spending forecasts.
+- Reviewed the existing monthly budget.
+- Configured and verified three budget alert thresholds.
+- Reviewed email notification settings.
+- Protected sensitive billing information.
+
+### Budget Alert Verification
+
+![Azure Budget Alerts](AZ104-Lab18-Budget-Alerts.png)
+
+### Skills Demonstrated
+
+- Azure Cost Management
+- Azure Budget Administration
+- Cost Analysis and Forecasting
+- Budget Alert Configuration
+- Cloud Cost Optimization
+- Cloud Financial Governance
+- Resource Cost Monitoring
+- FinOps Fundamentals
+
+### Project Outcome
+
+Successfully reviewed Azure infrastructure costs and configured budget alerts at 50%, 80%, and 100% of the monthly budget.
+
+Demonstrated practical cloud cost monitoring and financial governance in an Azure lab environment.
+
+Budget alerts provide spending notifications but do not automatically stop Azure resources.
