@@ -496,3 +496,61 @@ The following screenshot demonstrates that the original file contents were succe
 ### Project Outcome
 
 Successfully demonstrated Azure Blob Storage recovery using the Soft Delete feature, validating practical storage administration and data protection skills aligned with AZ-104.
+
+## Azure Blob Versioning and Recovery
+
+### Project Objective
+
+Implemented Azure Blob versioning to protect data against accidental modifications and restore previous file versions.
+
+### Lab Environment
+
+| Component | Configuration |
+|---|---|
+| Cloud Platform | Microsoft Azure |
+| Storage Account | az104restorelab01 |
+| Container | az104-lab-data |
+| Test File | az104-test.txt |
+| Blob Versioning | Enabled |
+| Access Tier | Hot |
+
+### Hands-on Implementation
+
+- Enabled Azure Blob versioning.
+- Modified an existing blob.
+- Verified automatic version creation.
+- Reviewed blob version history.
+- Restored a previous blob version.
+- Verified original file contents after restoration.
+
+### Recovery Results
+
+| Test | Result |
+|---|---|
+| Blob Versioning | Successful |
+| Version Creation | Successful |
+| Version History Verification | Successful |
+| Previous Version Restoration | Successful |
+| Data Integrity Verification | Successful |
+
+### Skills Demonstrated
+
+- Azure Storage Administration
+- Azure Blob Versioning
+- Data Protection
+- Version History Management
+- Data Recovery
+- Data Integrity Verification
+- Disaster Recovery Fundamentals
+
+### Blob Version History Screenshot
+
+![Azure Blob Version History](Azure-Blob-Version-History.png)
+
+### Blob Versioning Recovery Screenshot
+
+![Azure Blob Versioning Recovery](Azure-Blob-Versioning-Recovery.png)
+
+### Project Outcome
+
+Successfully implemented and tested Azure Blob versioning, restored a previous file version, and verified data integrity in a hands-on Azure lab environment aligned with AZ-104.
