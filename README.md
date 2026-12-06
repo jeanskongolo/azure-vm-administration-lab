@@ -322,3 +322,53 @@ Successfully implemented and validated an Azure Policy assignment in a hands-on 
 
 The policy was configured for compliance evaluation without blocking resource deployments.
 
+## Azure Resource Locks and Governance
+
+### Project Objective
+
+Implement Azure resource protection using management locks to prevent accidental deletion of cloud infrastructure.
+
+### Lab Configuration
+
+| Configuration | Value |
+|---|---|
+| Resource Group | Practice-skills |
+| Lock Name | AZ104-Delete-Protection |
+| Lock Type | Delete (CanNotDelete) |
+| Lock Scope | Resource Group |
+| Virtual Machine | AZ104-WINDOWS-01 |
+
+### Hands-on Implementation
+
+- Created a Delete lock at the resource group level.
+- Verified automatic lock inheritance by the Windows virtual machine.
+- Reviewed inherited lock restrictions.
+- Verified successful lock creation through Azure Activity Log.
+- Documented Azure resource protection and governance.
+
+### Resource Group Lock
+
+![Resource Group Lock](AZ104-Lab17-Resource-Group-Lock.png)
+
+### Virtual Machine Lock Inheritance
+
+![VM Inherited Lock](AZ104-Lab17-VM-Inherited-Lock.png)
+
+### Activity Log Verification
+
+![Lock Activity Log](AZ104-Lab17-Lock-ActivityLog.png)
+
+### Skills Demonstrated
+
+- Azure Resource Lock Management
+- Azure Governance
+- Resource Protection
+- Lock Scope and Inheritance
+- Azure Activity Log Monitoring
+- Cloud Infrastructure Administration
+
+### Project Outcome
+
+Successfully configured and verified Azure resource locks in a hands-on lab environment. Confirmed resource group lock inheritance and validated successful lock creation through Azure Activity Log.
+
+The Delete lock protects resources against accidental management-plane deletion while allowing authorized modifications.
