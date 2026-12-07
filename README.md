@@ -554,3 +554,63 @@ Implemented Azure Blob versioning to protect data against accidental modificatio
 ### Project Outcome
 
 Successfully implemented and tested Azure Blob versioning, restored a previous file version, and verified data integrity in a hands-on Azure lab environment aligned with AZ-104.
+
+---
+
+## Azure Blob Storage Lifecycle Management
+
+### Project Objective
+
+Implement an automated Azure Storage lifecycle management policy to optimize storage costs and manage blob access tiers.
+
+### Lab Environment
+
+| Component | Configuration |
+|---|---|
+| Cloud Platform | Microsoft Azure |
+| Storage Account | az104restorelab01 |
+| Container | az104-lab-data |
+| Policy Name | AZ104-Hot-To-Cool |
+| Blob Type | Block Blob |
+| Source Tier | Hot |
+| Destination Tier | Cool |
+| Modification Threshold | 30 days |
+| Policy Status | Enabled |
+
+### Hands-on Implementation
+
+- Configured Azure Blob Storage lifecycle management.
+- Created an automated Hot-to-Cool tiering policy.
+- Configured a 30-day modification threshold.
+- Applied container-specific blob filtering.
+- Verified the lifecycle policy using JSON Code View.
+- Confirmed that no automatic deletion was configured.
+
+### Validation Results
+
+| Test | Result |
+|---|---|
+| Lifecycle Policy Creation | Successful |
+| Policy Activation | Successful |
+| Container Filtering | Successful |
+| JSON Configuration Verification | Successful |
+| Automatic Deletion Prevention | Verified |
+| Actual Tier Transition | Not yet tested |
+
+### Skills Demonstrated
+
+- Azure Storage Administration
+- Azure Blob Lifecycle Management
+- Automated Storage Tiering
+- Azure Cost Optimization
+- JSON Policy Configuration
+- Storage Policy Management
+- Data Governance Fundamentals
+
+### Lifecycle Policy Verification Screenshot
+
+![Azure Blob Lifecycle Policy](Azure-Blob-Lifecycle-Policy.png)
+
+### Project Outcome
+
+Successfully configured and verified an automated Azure Blob Storage lifecycle management policy designed to optimize storage costs by transitioning eligible block blobs to the Cool access tier more than 30 days after modification. This hands-on project demonstrates practical Azure Storage administration skills aligned with AZ-104.
