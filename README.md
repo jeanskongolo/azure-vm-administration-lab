@@ -614,3 +614,112 @@ Implement an automated Azure Storage lifecycle management policy to optimize sto
 ### Project Outcome
 
 Successfully configured and verified an automated Azure Blob Storage lifecycle management policy designed to optimize storage costs by transitioning eligible block blobs to the Cool access tier more than 30 days after modification. This hands-on project demonstrates practical Azure Storage administration skills aligned with AZ-104.
+
+
+---
+
+## Azure Key Vault – Security and Secret Lifecycle Management
+
+### Project Objective
+
+Implement secure management of secrets and encryption keys using Azure Key Vault, Azure RBAC, managed identities, and data protection mechanisms.
+
+### Lab Environment
+
+| Component | Configuration |
+|---|---|
+| Cloud Platform | Microsoft Azure |
+| Service | Azure Key Vault |
+| Pricing Tier | Standard |
+| Region | East US 2 |
+| Authorization | Azure RBAC |
+| Soft Delete | Enabled |
+| Retention Period | 90 Days |
+| Purge Protection | Enabled |
+
+### Hands-on Implementation
+
+- Created and managed an Azure Key Vault encryption key.
+- Configured role-based access control (RBAC).
+- Assigned the Key Vault Secrets Officer role.
+- Verified managed identity encryption permissions.
+- Created and managed test secrets.
+- Implemented secret versioning and simulated secret rotation.
+- Disabled an older secret version.
+- Downloaded an encrypted secret backup.
+- Performed secret deletion and recovery.
+- Verified soft-delete and purge protection settings.
+- Removed temporary Secrets Officer permissions after testing.
+
+### Validation Results
+
+| Test | Result |
+|---|---|
+| Encryption Key Creation | Successful |
+| RBAC Role Assignment | Successful |
+| Managed Identity Permissions | Verified |
+| Secret Creation | Successful |
+| Secret Versioning | Successful |
+| Secret Rotation Simulation | Successful |
+| Older Version Deactivation | Successful |
+| Secret Backup Download | Successful |
+| Soft Delete | Verified |
+| Secret Recovery | Successful |
+| Purge Protection | Enabled |
+| Temporary Role Removal | Verified |
+
+### Skills Demonstrated
+
+- Azure Key Vault Administration
+- Azure Identity and Access Management
+- Role-Based Access Control (RBAC)
+- Managed Identities
+- Encryption Key Management
+- Secrets Management
+- Secret Rotation and Versioning
+- Backup and Recovery
+- Cloud Security
+- Least Privilege Access
+- Data Protection and Governance
+
+### Implementation Screenshots
+
+#### Encryption Key Creation
+
+![Encryption Key Creation](Azure-KeyVault-Encryption-Key-Created.png)
+
+#### Managed Identity and RBAC
+
+![Managed Identity RBAC](Azure-KeyVault-Managed-Identity-RBAC.png)
+
+#### Soft Delete and Purge Protection
+
+![Purge Protection](Azure-KeyVault-Purge-Protection.png)
+
+#### Secret Creation
+
+![Secret Creation](Azure-Key-Vault-Secret-Created.png)
+
+#### Secret Versioning
+
+![Secret Versioning](Azure-Key-Vault-Secret-Versioning.png)
+
+#### Secret Recovery and Version Status
+
+![Secret Recovery](Azure-KeyVault-Secret-Recovery.png)
+
+### Project Outcome
+
+Successfully implemented and validated Azure Key Vault security controls, encryption key management, secret lifecycle management, role-based permissions, and recovery mechanisms in a hands-on Azure administration lab.
+
+This project demonstrates practical cloud security, identity management, and data protection skills relevant to Azure Administrator and Cloud Engineer roles.
+
+### Security Considerations
+
+- Used test credentials for lab activities.
+- Excluded secret values and encrypted backup files from the public repository.
+- Applied resource-level permissions.
+- Removed temporary access permissions after testing.
+- Enabled protection against premature permanent deletion.
+
+---
