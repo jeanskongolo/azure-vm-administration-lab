@@ -723,3 +723,70 @@ This project demonstrates practical cloud security, identity management, and dat
 - Enabled protection against premature permanent deletion.
 
 ---
+---
+
+## Azure Managed Identity and Key Vault Integration
+
+### Project Objective
+
+Implement passwordless authentication between an Azure
+virtual machine and Azure Key Vault using a system-assigned
+managed identity and role-based access control (RBAC).
+
+### Hands-on Implementation
+
+- Enabled system-assigned managed identity on an Azure VM.
+- Assigned the Key Vault Secrets User role at resource scope.
+- Configured Microsoft Entra ID authentication.
+- Requested an access token using Azure Instance Metadata
+  Service (IMDS).
+- Configured REST API authorization using PowerShell.
+- Successfully retrieved a Key Vault secret.
+- Verified secret retrieval without exposing its value.
+- Removed sensitive variables from the PowerShell session.
+
+### Validation Results
+
+| Test | Result |
+|---|---|
+| Managed Identity Configuration | Successful |
+| RBAC Role Assignment | Successful |
+| Access Token Generation | Successful |
+| Bearer Token Authentication | Verified |
+| Key Vault Secret Retrieval | Successful |
+| Secret Retrieval Verification | True |
+| PowerShell Variable Cleanup | Completed |
+
+### Skills Demonstrated
+
+- Azure Managed Identity
+- Microsoft Entra ID
+- Azure Key Vault Administration
+- Role-Based Access Control (RBAC)
+- Passwordless Authentication
+- Azure REST API Integration
+- Windows PowerShell
+- Cloud Identity and Access Management
+- Secure Credential Management
+- Principle of Least Privilege
+
+### Verification Screenshot
+
+![Managed Identity Secret Retrieval](Azure-Managed-Identity-Secret-Retrieval.png)
+
+### Security Considerations
+
+- Used test credentials for lab activities.
+- Restricted permissions to the Key Vault resource.
+- Avoided storing authentication credentials in scripts.
+- Excluded access tokens and secret values from GitHub.
+- Removed sensitive PowerShell variables after testing.
+
+### Project Outcome
+
+Successfully implemented and validated passwordless
+authentication between an Azure virtual machine and
+Azure Key Vault, demonstrating practical cloud security,
+identity management, and secure application integration
+skills relevant to Azure Administrator and Cloud Engineer
+roles.
