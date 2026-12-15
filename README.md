@@ -888,3 +888,94 @@ Cloud Engineer, and DevOps Engineer roles.
 The NSG was deployed as a standalone lab resource.
 Live network traffic filtering was not tested in
 this exercise.
+
+---
+
+## Azure Bicep – Infrastructure as Code (IaC)
+
+### Project Objective
+
+Deploy an Azure Network Security Group using Azure Bicep
+and Azure CLI to demonstrate automated infrastructure
+provisioning and deployment validation.
+
+### Lab Environment
+
+- Platform: Microsoft Azure
+- Resource Group: Practice-skills
+- Region: East US 2
+- Deployment Tool: Azure CLI
+- Infrastructure as Code: Azure Bicep
+- Resource: AZ104-BICEP-NSG
+
+### Implementation Steps
+
+- Installed and verified the Azure Bicep CLI.
+- Created a declarative Bicep template.
+- Configured a resource location parameter.
+- Validated the Bicep template.
+- Performed What-If deployment analysis.
+- Deployed the Network Security Group using Azure CLI.
+- Verified successful resource provisioning.
+- Published source code and evidence to GitHub.
+
+### Source Code
+
+[Bicep Deployment Template](bicep-templates/main.bicep)
+
+### Validation Results
+
+| Test | Result |
+|---|---|
+| Bicep CLI Installation | Successful |
+| Template Validation | Successful |
+| What-If Analysis | Successful |
+| Resources to Create | 1 |
+| Existing Resources Ignored | 16 |
+| Bicep Deployment | Succeeded |
+| NSG Verification | Succeeded |
+
+### Skills Demonstrated
+
+- Azure Bicep
+- Infrastructure as Code (IaC)
+- Azure CLI
+- Azure Cloud Shell
+- Declarative Infrastructure Configuration
+- Automated Resource Provisioning
+- Deployment Validation
+- What-If Analysis
+- Azure Network Security Groups
+- GitHub Version Control
+
+### Verification Screenshots
+
+#### What-If Deployment Analysis
+
+![Bicep What-If](Azure-Bicep-What-If-Validation.png)
+
+#### Successful Bicep Deployment
+
+![Bicep Deployment](Azure-Bicep-Deployment-Success.png)
+
+#### Network Security Group Verification
+
+![Bicep NSG](Azure-Bicep-NSG-Verification.png)
+
+### Security Considerations
+
+- Excluded credentials and sensitive identifiers.
+- Sanitized deployment screenshots.
+- Retained default NSG security rules.
+- Avoided unnecessary inbound access rules.
+- Deployed a standalone lab resource.
+
+### Project Outcome
+
+Successfully deployed and verified an Azure Network
+Security Group using Azure Bicep and Azure CLI,
+demonstrating practical infrastructure automation
+skills relevant to Azure Administrator, Cloud Engineer,
+and DevOps Engineer roles.
+
+Live network traffic filtering was not tested in this lab.
