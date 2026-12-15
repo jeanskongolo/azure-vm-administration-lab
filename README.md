@@ -790,3 +790,101 @@ Azure Key Vault, demonstrating practical cloud security,
 identity management, and secure application integration
 skills relevant to Azure Administrator and Cloud Engineer
 roles.
+
+---
+
+## Azure Infrastructure as Code (IaC) — ARM Template Deployment
+
+### Project Objective
+
+Implement Infrastructure as Code using Azure Resource
+Manager (ARM) templates to automate the deployment of
+Azure networking resources through declarative JSON
+configuration.
+
+### Lab Environment
+
+| Component | Configuration |
+|---|---|
+| Cloud Platform | Microsoft Azure |
+| Deployment Method | ARM Template |
+| Template Language | JSON |
+| Resource Type | Network Security Group |
+| Resource Name | AZ104-IAC-NSG |
+| Resource Group | Practice-skills |
+| Region | East US 2 |
+| Deployment Status | Successful |
+
+### Hands-on Implementation
+
+- Created a custom Azure Resource Manager template.
+- Defined a Network Security Group using JSON.
+- Configured the resource API version.
+- Used a resource group location expression.
+- Deployed the template through the Azure Portal.
+- Verified successful resource provisioning.
+- Validated default inbound and outbound security rules.
+- Published the ARM template source code to GitHub.
+- Documented deployment and verification evidence.
+
+### ARM Template Source Code
+
+[View ARM Template JSON](arm-templates/nsg-deployment.json)
+
+### Validation Results
+
+| Test | Result |
+|---|---|
+| ARM Template Creation | Successful |
+| Template Deployment | Successful |
+| NSG Resource Provisioning | Successful |
+| Default Inbound Rules | Verified |
+| Default Outbound Rules | Verified |
+| GitHub Source Code Publication | Successful |
+| Custom Security Rules | None configured |
+| Subnet and NIC Association | None configured |
+
+### Skills Demonstrated
+
+- Infrastructure as Code (IaC)
+- Azure Resource Manager (ARM)
+- JSON Template Development
+- Azure Infrastructure Automation
+- Declarative Resource Configuration
+- Azure Network Security Groups
+- Automated Resource Provisioning
+- Azure Deployment Validation
+- GitHub Source Code Management
+- Cloud Infrastructure Documentation
+
+### Deployment Verification Screenshots
+
+#### Successful ARM Template Deployment
+
+![ARM Template Deployment](Azure-ARM-Template-Deployment-Success.png)
+
+#### Network Security Group Verification
+
+![NSG Verification](Azure-ARM-Template-NSG-Verification.png)
+
+### Security Considerations
+
+- Excluded credentials and sensitive identifiers
+  from the ARM template.
+- Sanitized deployment verification screenshots.
+- Retained default NSG security rules.
+- Avoided creating unnecessary inbound access rules.
+- Kept the lab NSG isolated from existing workloads.
+
+### Project Outcome
+
+Successfully deployed an Azure Network Security Group
+using an ARM template, demonstrating practical
+Infrastructure as Code, declarative configuration,
+automated resource provisioning, and deployment
+validation skills relevant to Azure Administrator,
+Cloud Engineer, and DevOps Engineer roles.
+
+The NSG was deployed as a standalone lab resource.
+Live network traffic filtering was not tested in
+this exercise.
