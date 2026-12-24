@@ -979,3 +979,18 @@ skills relevant to Azure Administrator, Cloud Engineer,
 and DevOps Engineer roles.
 
 Live network traffic filtering was not tested in this lab.
+
+
+## Microsoft Certifications
+
+- Microsoft Certified: Azure Administrator Associate (AZ-104)
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+
+[Verify my Microsoft Certification](https://learn.microsoft.com/en-us/users/jeanjaqueskongolo-3768/credentials/certification/azure-administrator)
+
+## About This Portfolio
+
+This portfolio demonstrates hands-on Microsoft Azure
+administration, infrastructure deployment, networking,
+security, PowerShell troubleshooting, backup, recovery
+and cost optimization through practical lab projects.
