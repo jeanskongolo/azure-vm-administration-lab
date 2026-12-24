@@ -994,3 +994,45 @@ This portfolio demonstrates hands-on Microsoft Azure
 administration, infrastructure deployment, networking,
 security, PowerShell troubleshooting, backup, recovery
 and cost optimization through practical lab projects.
+
+## Azure Cost Management and Optimization
+
+### Project Objective
+Analyze Azure resource spending and implement cost
+optimization and budget monitoring strategies.
+
+### Hands-On Tasks Completed
+
+- Analyzed resource spending using Azure Cost Management.
+- Identified virtual machine and managed disk costs.
+- Converted Premium SSD (P10) to Standard SSD (E10).
+- Verified the updated managed disk configuration.
+- Deallocated the Azure virtual machine.
+- Created a $50 monthly budget.
+
+### Budget Alert Configuration
+
+| Alert Type | Threshold |
+|------------|-----------|
+| Actual cost | 50% |
+| Actual cost | 80% |
+| Actual cost | 100% |
+| Forecasted cost | 100% |
+
+### Results
+
+- Successfully implemented cost optimization measures.
+- Configured proactive budget monitoring and alerts.
+- Actual cost savings have not yet been measured.
+
+### Skills Demonstrated
+
+- Azure Cost Management
+- Cloud cost optimization
+- Managed disk administration
+- Virtual machine lifecycle management
+- Budget configuration and forecasting
+- Cloud financial governance
+
+### Lab Status
+Completed.
