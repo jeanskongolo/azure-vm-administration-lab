@@ -981,6 +981,69 @@ and DevOps Engineer roles.
 Live network traffic filtering was not tested in this lab.
 
 
+### Advanced Bicep Deployment and Troubleshooting
+
+#### Objectives
+
+- Troubleshoot Bicep CLI installation issues.
+- Compile Bicep templates into ARM JSON.
+- Resolve Azure resource group deployment errors.
+- Preview infrastructure changes before deployment.
+- Verify successful provisioning and network isolation.
+
+#### Troubleshooting and Resolution
+
+| Issue | Resolution |
+|---|---|
+| Bicep CLI not found | Installed Bicep using Azure CLI |
+| ResourceGroupNotFound | Identified the correct resource group using Azure CLI |
+
+#### Deployment Results
+
+| Property | Result |
+|---|---|
+| Resource Group | Practice-skills |
+| Region | East US 2 |
+| Resource Name | NSG-BICEP-LAB |
+| ARM Compilation | Successful |
+| Deployment Validation | Successful |
+| What-If Analysis | 1 to create, 17 to ignore |
+| Provisioning Status | Succeeded |
+| Custom Security Rules | 0 |
+| Default Security Rules | 6 |
+| Associated Subnets | None |
+| Associated Network Interfaces | None |
+
+#### Deployment Evidence
+
+- [Bicep CLI Installation](Azure-Bicep-CLI-Installation-Verified.png)
+- [Bicep Template](Azure-Bicep-NSG-Template.png)
+- [ARM Compilation](Azure-Bicep-ARM-Compilation-Success.png)
+- [Deployment Validation](Azure-Bicep-Deployment-Validation-Success.png)
+- [What-If Analysis](Azure-Bicep-WhatIf-Analysis-Success.png)
+- [Successful Deployment](Azure-Bicep-NSG-Deployment-Success.png)
+- [Resource Verification](Azure-Bicep-NSG-Resource-Verification.png)
+- [Network Isolation](Azure-Bicep-NSG-Isolation-Verification.png)
+
+#### Skills Demonstrated
+
+- Infrastructure as Code (IaC)
+- Azure Bicep and ARM templates
+- Azure CLI administration
+- Deployment troubleshooting
+- Infrastructure change management
+- Network security automation
+
+#### Lab Limitations
+
+The NSG was deployed without association to a subnet or
+network interface. Live network traffic filtering was
+not tested.
+
+The existing repository Bicep template uses a different
+NSG name but follows the same resource configuration.
+
+
 ## Microsoft Certifications
 
 - Microsoft Certified: Azure Administrator Associate (AZ-104)
