@@ -100,3 +100,42 @@ Live network traffic filtering was not tested. Terraform state was stored in per
 ## Project Status
 
 Completed successfully as a hands-on Azure infrastructure administration lab.
+
+
+## Lab Screenshots and Evidence
+
+### 1. Terraform Initialization
+![Terraform Initialization](Azure-Terraform-Initialization-Success.png)
+
+### 2. Configuration Validation
+![Configuration Validation](Azure-Terraform-Configuration-Validation.png)
+
+### 3. NSG Configuration
+![NSG Configuration](Azure-Terraform-NSG-Configuration.png)
+
+### 4. Terraform Deployment Plan
+![Deployment Plan](Azure-Terraform-Deployment-Plan-Success.png)
+
+### 5. Successful Deployment
+![Deployment Success](Azure-Terraform-Deployment-Success.png)
+
+### 6. Azure Resource Verification
+![Resource Verification](Azure-Terraform-NSG-Resource-Verification.png)
+
+### 7. Storage Network Troubleshooting
+![Storage Network Rules](Azure-CloudShell-Storage-Network-Rules.png)
+
+### 8. Persistent Cloud Shell Storage
+![Persistent Storage](Azure-CloudShell-Persistent-Storage-Verified.png)
+
+### 9. Terraform State Recovery
+![State Import](Azure-Terraform-State-Import-Success.png)
+
+### 10. Final State Verification
+![State Verification](Azure-Terraform-Final-State-Verification.png)
+
+### 11. Infrastructure Consistency
+![No Changes](Azure-Terraform-Recovery-No-Changes.png)
+
+### 12. GitHub Security Exclusions
+![GitIgnore Verification](Azure-Terraform-GitIgnore-Verification.png)
